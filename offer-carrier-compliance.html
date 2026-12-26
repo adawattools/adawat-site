@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>فحص تأمين الناقلين — لكل ناقل | Adawat</title>
+<meta name="description" content="فحص سلطة الناقل وتأمينه من سجلات FMCSA العامة، لكل ناقل يتم فحصه، مع سجل إكسل شغّال وتقرير استثناءات.">
+<style>
+:root{--ink:#14213d;--mut:#5b6478;--line:#e3e7ef;--bg:#fbfcfe;--acc:#1f5fd0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Segoe UI",Tahoma,system-ui,sans-serif}
+.wrap{max-width:880px;margin:0 auto;padding:28px 18px 64px}
+h1{font-size:28px;margin:0 0 6px}
+h2{font-size:19px;margin:26px 0 8px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+.en{direction:ltr;text-align:left;color:var(--mut);font-size:14px}
+p.lead{color:var(--mut)}
+.price{background:#eef4ff;border:1px solid #cfe0ff;border-radius:12px;padding:12px 16px;margin:14px 0;font-weight:700;direction:ltr;text-align:left}
+.price small{display:block;font-weight:400;color:#5b6478;font-size:13px;direction:rtl;text-align:right;margin-top:6px}
+ul{margin:6px 0;padding-inline-start:20px} li{margin:6px 0}
+.box{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:16px 0}
+a{color:var(--acc)}
+.foot{margin-top:36px;border-top:1px solid var(--line);padding-top:14px;color:var(--mut);font-size:14px}
+img{max-width:100%;border:1px solid var(--line);border-radius:10px;display:block;margin:10px 0}
+table{width:100%;border-collapse:collapse;margin:10px 0;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:right;vertical-align:top}
+th{color:var(--mut);font-weight:600;font-size:14px}
+.ltr{direction:ltr;text-align:left}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>فحص تأمين الناقلين — لكل ناقل يتم فحصه</h1>
+<div class="en">Carrier insurance and authority check — priced per carrier</div>
+
+<p class="lead">كل ناقل بتشغله لازم يكون عنده تأمين مسؤولية ساري. الملف اللي بيوصلك بيقول لك بالظبط مين عنده ومين لأ، ومن أنهي يوم، وإيه اللي محتاج يتطلب منه قبل أول شحنة. كله من سجلات FMCSA العامة، وكل صف فيه رابطه اللي يثبته.</p>
+
+<div class="price" dir="ltr">$4.00 per carrier checked · €3.76 · £3.12 · SAR 15 · AED 15 · EGP 216
+<small dir="rtl">الحد الأدنى للدفعة 25 ناقلًا (100 دولار) · تسليم خلال 48 ساعة · ملف إكسل شغّال، مش صورة</small></div>
+
+<h2>اللي بتستلمه</h2>
+<ul>
+<li>سجل إكسل بكل ناقل: رقم USDOT، الاسم القانوني، شركة التأمين، رقم البوليصة، الحد، تاريخ السريان، والأشهر من بداية البوليصة.</li>
+<li>عمود حالة محسوب بالمعادلات: مطابق، أقل من الحد، يحتاج تجديد، أو لا يوجد إقرار مسؤولية.</li>
+<li>صفحة استثناءات: كل ناقل محتاج إجراء، والسبب مكتوب بجملة واحدة، والإجراء المطلوب.</li>
+<li>لوحة أرقام: عدد المطابق والمحجوز والمتأخر، وإجمالي الحدود، ونسبة الكتاب اللي من غير إقرار مسؤولية.</li>
+<li>قائمة مستندات الاستلام (سلطة، شهادة مسؤولية، شهادة بضائع، W-9، اتفاقية، تقييم سلامة) بنسبة إنجاز لكل ناقل.</li>
+<li>عمود المصدر: رابط FMCSA الخاص بكل ناقل، عشان أي سطر يتأكد في ثانية.</li>
+</ul>
+
+<h2>شكل الملف قبل ما تدفع</h2>
+<p>دي صورة من ملف عينة حقيقي، 18 ناقلًا بسجلاتهم الفعلية. الملف الشغّال نفسه بيتسلم بعد الدفع، والصورة هنا للعرض فقط.</p>
+<img src="preview-carrier-register.png" alt="عينة من سجل فحص تأمين الناقلين">
+<p class="en">Sample of the carrier register. Real FMCSA records, 18 carriers. The working file is delivered to the buyer; only this preview is public.</p>
+
+<h2>اللي بنفحصه</h2>
+<table>
+<tr><th>البند</th><th>القاعدة</th></tr>
+<tr><td>تأمين المسؤولية العامة</td><td>750,000 دولار حد أدنى فيدرالي للنقل العام (49 CFR 387.9) — أقل من كده يعني إيقاف الشغل مع الناقل</td></tr>
+<tr><td>عمر البوليصة</td><td>12 شهرًا أو أكثر يعني شهادة تجديد مطلوبة قبل أول شحنة</td></tr>
+<tr><td>تأمين البضائع</td><td>إقرار BMC-34 بيتسجل بـ 5,000 دولار دايمًا، لأن ده الحد الأدنى القانوني للإقرار (49 CFR 387.303) ومش حد تغطية. بنسجله كإقرار أدنى، وحد البضائع الحقيقي بيتاخد من شهادة الناقل نفسه</td></tr>
+<tr><td>غياب الإقرار</td><td>ناقل عنده إقرار بضائع فقط من غير مسؤولية = مطلوب شهادته الخاصة باسم الوسيط</td></tr>
+</table>
+
+<h2>الأرقام بتفرق</h2>
+<p>في سجلات FMCSA نوعين من الأرقام: إقرار المسؤولية (BMC-91 أو 91X) وفيه حدود حقيقية مختلفة من ناقل لناقل — 750 ألف و مليون و 2 مليون وغيرها. وإقرار البضائع (BMC-34) وكل سجلاته في الملف العام بـ 5,000 دولار بالظبط، لأنه حد أدنى قانوني للإقرار مش حد تغطية. الملف بيفرّق بين الاتنين، ومبيبيعش رقم إقرار على إنه تغطية.</p>
+
+<h2>مين بيشتريه</h2>
+<p>وسطاء الشحن، وشركات 3PL، والموزعون، ووكلاء الشحن اللي بيشغلوا ناقلين جدد كل أسبوع. الفحص بيتكرر مع كل ناقل جديد، والتكلفة الحقيقية مش الفحص، التكلفة إن شحنة تتحرك على بوليصة منتهية.</p>
+
+<h2>الحدود</h2>
+<p>إحنا بنفحص ونسجل ونبلّغ. مش بنقدّر غطاء تأميني ولا بناخد قرار التشغيل مكانك، وقرار إيقاف ناقل عندك انت.</p>
+
+<h2>إزاي تبدأ</h2>
+<p>ابعت عدد الناقلين اللي عايز تفحصهم على <span class="ltr">studiobela.eg.work@gmail.com</span>، ونرد بملف عينة من 3 ناقلين من كتابك مجانًا، وبعدها الدفعة كاملة خلال 48 ساعة. الحجز من صفحة الخدمة على Contra، والدفع من Gumroad أو Contra.</p>
+
+<div class="foot">أدوات · Adawat Tools · <span class="ltr">studiobela.eg.work@gmail.com</span></div>
+</div>
+</body>
+</html>
