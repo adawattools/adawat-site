@@ -1,0 +1,91 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تفقيط الأرقام بالعربي — اكتب المبلغ بالحروف</title>
+<meta name="description" content="أداة مجانية تحوّل الرقم إلى مبلغ مكتوب بالحروف العربية، بالجنيه والريال والدولار واليورو، جاهز للنسخ في فاتورة أو عقد أو شيك.">
+<style>
+:root{--ink:#14213d;--mut:#5b6478;--line:#e3e7ef;--bg:#fbfcfe;--acc:#1f5fd0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Segoe UI",Tahoma,system-ui,sans-serif}
+.wrap{max-width:820px;margin:0 auto;padding:28px 18px 64px}
+h1{font-size:28px;margin:0 0 6px}
+h2{font-size:20px;margin:28px 0 8px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+p.lead{color:var(--mut)}
+.tool{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;margin:18px 0}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+input[type=text],select{font:inherit;padding:11px 12px;border:1px solid #cbd3e1;border-radius:10px;background:#fff;color:var(--ink)}
+input[type=text]{flex:1 1 240px;direction:ltr;text-align:left;font-size:20px;letter-spacing:.5px}
+select{flex:0 1 180px}
+button{font:inherit;font-weight:700;padding:11px 22px;border:0;border-radius:10px;background:var(--acc);color:#fff;cursor:pointer}
+button:hover{background:#1a4fae}
+.out{margin-top:16px;background:#eef4ff;border:1px solid #cfe0ff;border-radius:12px;padding:14px 16px;font-size:20px;font-weight:700;min-height:64px}
+.out small{display:block;font-weight:400;color:var(--mut);font-size:13px;margin-top:6px}
+ul{margin:6px 0;padding-inline-start:20px} li{margin:5px 0}
+.buy{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:16px 0}
+a{color:var(--acc)}
+.foot{margin-top:36px;border-top:1px solid var(--line);padding-top:14px;color:var(--mut);font-size:14px}
+</style>
+</head><body><div class="wrap">
+<h1>تفقيط الأرقام بالعربي</h1>
+<p class="lead">اكتب الرقم واختار العملة، ويطلع لك المبلغ مكتوب بالحروف، جاهز للنسخ في فاتورة أو عقد أو شيك. الأداة مجانية وبتشتغل على طول من غير تسجيل.</p>
+
+<div class="tool">
+<div class="row">
+<input id="num" type="text" inputmode="decimal" placeholder="1250.75" value="1250.75" aria-label="المبلغ بالأرقام">
+<select id="cur" aria-label="العملة">
+<option value="EGP" selected>جنيه مصري</option>
+<option value="SAR">ريال سعودي</option>
+<option value="AED">درهم إماراتي</option>
+<option value="USD">دولار أمريكي</option>
+<option value="EUR">يورو</option>
+<option value="GBP">جنيه إسترليني</option>
+</select>
+<button id="go" type="button">حوّل</button>
+</div>
+<div class="out" id="out">اكتب رقمًا واضغط حوّل.<small>مثال: 1250.75 جنيه ← ألف ومئتان وخمسون جنيهًا وخمسة وسبعون قرشًا.</small></div>
+</div>
+
+<h2>بتنفع في إيه</h2>
+<ul>
+<li>فاتورة أو عرض سعر لازم فيه المبلغ بالحروف جنب الأرقام.</li>
+<li>عقد أو إيصال استلام، والشيكات اللي بيكتبها البنك بالحروف.</li>
+<li>مراجعة فاتورة وصلتك، تتأكد إن المبلغ المكتوب بالحروف مطابق للأرقام.</li>
+</ul>
+
+<h2>اللي بيحصل فيها</h2>
+<ul>
+<li>الكسور تتحول لقرش أو سنت حسب العملة، والجملة تنتهي بكلمة «فقط».</li>
+<li>بتقبل الأرقام الإنجليزية والعربية، وبتحط الفواصل أو تسيبها.</li>
+<li>الحساب بيتم على سيرفرنا، ومفيش أي بيانات بتتخزن عندنا.</li>
+</ul>
+
+<div class="buy">
+<p><strong>محتاج فواتير كاملة؟</strong> أداة الفواتير العربية بتعمل الملف كله بدون إنترنت: بنود وخصم وضريبة وتفقيط بالحروف وترقيم تسلسلي، بـ 9 دولار من <a href="https://adawattools.gumroad.com/l/fatoura">صفحة الأداة على المتجر</a>.</p>
+<p>وللشغل المخصص (فواتير بمواصفاتك، أو تفقيط بدفعات): <a href="https://contra.com/adawat_tools">صفحتنا في Contra</a>.</p>
+</div>
+
+<div class="foot">أدوات · <a href="index.html">الملفات الجاهزة</a> · <a href="adawat-services.html">الخدمات</a> · <a href="https://contra.com/adawat_tools">صفحتنا في Contra</a></div>
+</div>
+<script>
+(function(){
+  var num=document.getElementById('num'),cur=document.getElementById('cur'),out=document.getElementById('out'),go=document.getElementById('go');
+  var API='https://adawat-arabic-invoice.adawat-tools.workers.dev/tafqeet';
+  var seq=0;
+  function show(html,small){out.innerHTML=html+(small?'<small>'+small+'</small>':'');}
+  function clean(v){return (v||'').replace(/[٠-٩]/g,function(d){return String(d.charCodeAt(0)-0x0660);}).replace(/[,\s]/g,'');}
+  function run(){
+    var v=clean(num.value), my=++seq;
+    if(!v||isNaN(Number(v))){show('اكتب رقمًا واضغط حوّل.','مثال: 1250.75 جنيه ← ألف ومئتان وخمسون جنيهًا وخمسة وسبعون قرشًا.');return;}
+    show('بنحوّل…','');
+    fetch(API+'?number='+encodeURIComponent(v)+'&currency='+encodeURIComponent(cur.value))
+      .then(function(r){if(!r.ok)throw new Error('bad');return r.json();})
+      .then(function(d){if(my!==seq)return;show(d.words||'مقدرناش نحوّل الرقم.','اضغط على النص عشان تنسخه.');})
+      .catch(function(){if(my!==seq)return;show('الخدمة مش متاحة دلوقتي.','جرّب تاني بعد شوية، أو استخدم <a href="https://adawattools.gumroad.com/l/fatoura">أداة الفواتير</a> اللي بتشتغل بدون إنترنت.');});
+  }
+  go.addEventListener('click',run);
+  num.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();run();}});
+  num.addEventListener('input',function(){clearTimeout(num._t);num._t=setTimeout(run,400);});
+  cur.addEventListener('change',run);
+  run();
+})();
+</script>
+</body></html>
